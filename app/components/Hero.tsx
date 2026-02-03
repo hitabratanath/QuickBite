@@ -1,12 +1,28 @@
+import Link from "next/link";
 import SearchIcon from "./icons/SearchIcon";
 import LocationSelector from "./LocationSelector";
 
 export default function Hero() {
   return (
-    <section className="bg-green-500 py-16 pb-32 px-6 relative overflow-x-clip">
-      {/* Decorative elements - simplified for demo */}
-      <div className="absolute left-0 top-0 w-32 h-32 bg-green-400/30 rounded-full -translate-x-1/2 -translate-y-1/2" />
-      <div className="absolute right-0 bottom-0 w-48 h-48 bg-green-400/30 rounded-full translate-x-1/4 translate-y-1/4" />
+    <section className="bg-green-500 py-16 pb-32 px-6 relative overflow-hidden">
+      {/* Watermark Food Icons - Scattered in background */}
+      <div className="absolute inset-0 opacity-10 pointer-events-none select-none overflow-hidden">
+        {/* Left side watermarks */}
+        <span className="absolute left-[5%] top-[10%] text-8xl transform -rotate-12">🍕</span>
+        <span className="absolute left-[2%] top-[50%] text-7xl transform rotate-6">🍔</span>
+        <span className="absolute left-[10%] bottom-[15%] text-9xl transform -rotate-6">🥗</span>
+        <span className="absolute left-[15%] top-[30%] text-6xl transform rotate-12">🌮</span>
+
+        {/* Right side watermarks */}
+        <span className="absolute right-[5%] top-[15%] text-8xl transform rotate-12">🍣</span>
+        <span className="absolute right-[2%] top-[55%] text-7xl transform -rotate-6">🍜</span>
+        <span className="absolute right-[10%] bottom-[10%] text-9xl transform rotate-6">🍛</span>
+        <span className="absolute right-[15%] top-[35%] text-6xl transform -rotate-12">🥟</span>
+
+        {/* Center scattered (subtle) */}
+        <span className="absolute left-[30%] top-[5%] text-6xl transform rotate-45">🍰</span>
+        <span className="absolute right-[30%] bottom-[5%] text-6xl transform -rotate-45">☕</span>
+      </div>
 
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Main Heading */}
@@ -19,16 +35,14 @@ export default function Hero() {
           {/* Location Selector */}
           <LocationSelector />
 
-          {/* Search Input */}
-          <div className="flex items-center gap-3 bg-white px-4 py-3 rounded-lg flex-1 hover:shadow-md transition-shadow">
-            <input
-              type="text"
-              placeholder="Search for restaurant, item or more"
-              className="flex-1 outline-none text-gray-700 placeholder-gray-400 bg-transparent"
-              readOnly
-            />
+          {/* Search Input - Links to search page */}
+          <Link
+            href="/search"
+            className="flex items-center gap-3 bg-white px-4 py-3 rounded-lg flex-1 hover:shadow-md transition-shadow cursor-pointer"
+          >
+            <span className="flex-1 text-gray-400">Search for restaurant, item or more</span>
             <SearchIcon className="w-5 h-5 text-gray-400" />
-          </div>
+          </Link>
         </div>
       </div>
     </section>

@@ -24,7 +24,7 @@ const cards: ServiceCard[] = [
     id: "grocery",
     badge: "UP TO 30% OFF",
     badgeColor: "bg-purple-600",
-    title: "Instamart",
+    title: "Quickmart",
     subtitle: "INSTANT GROCERY",
     imageBg: "bg-emerald-100",
     imageIcon: "🛒",

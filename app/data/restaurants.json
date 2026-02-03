@@ -1,0 +1,214 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Meghana Foods",
+      "type": "Restaurant",
+      "cuisine": "Biryani, South Indian",
+      "image": "🍛"
+    },
+    {
+      "id": 2,
+      "name": "Meghana Biryani",
+      "type": "Restaurant",
+      "cuisine": "Biryani, North Indian",
+      "image": "🍚"
+    },
+    {
+      "id": 3,
+      "name": "Meghana Special Boneless Biryani",
+      "type": "Dish",
+      "cuisine": "Biryani",
+      "image": "🍗"
+    },
+    {
+      "id": 4,
+      "name": "Pizza Hut",
+      "type": "Restaurant",
+      "cuisine": "Pizzas, Italian",
+      "image": "🍕"
+    },
+    {
+      "id": 5,
+      "name": "Domino's Pizza",
+      "type": "Restaurant",
+      "cuisine": "Pizzas, Fast Food",
+      "image": "🍕"
+    },
+    {
+      "id": 6,
+      "name": "Margherita Pizza",
+      "type": "Dish",
+      "cuisine": "Italian",
+      "image": "🍕"
+    },
+    {
+      "id": 7,
+      "name": "Burger King",
+      "type": "Restaurant",
+      "cuisine": "Burgers, Fast Food",
+      "image": "🍔"
+    },
+    {
+      "id": 8,
+      "name": "McDonald's",
+      "type": "Restaurant",
+      "cuisine": "Burgers, Fast Food",
+      "image": "🍔"
+    },
+    {
+      "id": 9,
+      "name": "McSpicy Chicken Burger",
+      "type": "Dish",
+      "cuisine": "Fast Food",
+      "image": "🍔"
+    },
+    {
+      "id": 10,
+      "name": "KFC",
+      "type": "Restaurant",
+      "cuisine": "Chicken, Fast Food",
+      "image": "🍗"
+    },
+    {
+      "id": 11,
+      "name": "Fried Chicken Bucket",
+      "type": "Dish",
+      "cuisine": "Fast Food",
+      "image": "🍗"
+    },
+    {
+      "id": 12,
+      "name": "Chai Point",
+      "type": "Restaurant",
+      "cuisine": "Tea, Snacks",
+      "image": "🍵"
+    },
+    {
+      "id": 13,
+      "name": "Masala Chai",
+      "type": "Dish",
+      "cuisine": "Beverages",
+      "image": "🍵"
+    },
+    {
+      "id": 14,
+      "name": "Paradise Biryani",
+      "type": "Restaurant",
+      "cuisine": "Biryani, Hyderabadi",
+      "image": "🍛"
+    },
+    {
+      "id": 15,
+      "name": "Hyderabadi Dum Biryani",
+      "type": "Dish",
+      "cuisine": "Biryani",
+      "image": "🍛"
+    },
+    {
+      "id": 16,
+      "name": "Taco Bell",
+      "type": "Restaurant",
+      "cuisine": "Mexican, Fast Food",
+      "image": "🌮"
+    },
+    {
+      "id": 17,
+      "name": "Subway",
+      "type": "Restaurant",
+      "cuisine": "Sandwiches, Healthy",
+      "image": "🥪"
+    },
+    {
+      "id": 18,
+      "name": "Veggie Delight Sub",
+      "type": "Dish",
+      "cuisine": "Sandwiches",
+      "image": "🥪"
+    },
+    {
+      "id": 19,
+      "name": "Starbucks",
+      "type": "Restaurant",
+      "cuisine": "Coffee, Cafe",
+      "image": "☕"
+    },
+    {
+      "id": 20,
+      "name": "Cappuccino",
+      "type": "Dish",
+      "cuisine": "Coffee",
+      "image": "☕"
+    },
+    {
+      "id": 21,
+      "name": "Baskin Robbins",
+      "type": "Restaurant",
+      "cuisine": "Ice Cream, Desserts",
+      "image": "🍨"
+    },
+    {
+      "id": 22,
+      "name": "Chocolate Truffle Cake",
+      "type": "Dish",
+      "cuisine": "Desserts",
+      "image": "🍰"
+    },
+    {
+      "id": 23,
+      "name": "Haldiram's",
+      "type": "Restaurant",
+      "cuisine": "North Indian, Sweets",
+      "image": "🍛"
+    },
+    {
+      "id": 24,
+      "name": "Paneer Butter Masala",
+      "type": "Dish",
+      "cuisine": "North Indian",
+      "image": "🍛"
+    },
+    {
+      "id": 25,
+      "name": "Wow! Momo",
+      "type": "Restaurant",
+      "cuisine": "Momos, Chinese",
+      "image": "🥟"
+    },
+    {
+      "id": 26,
+      "name": "Steamed Momos",
+      "type": "Dish",
+      "cuisine": "Chinese",
+      "image": "🥟"
+    },
+    {
+      "id": 27,
+      "name": "Barbeque Nation",
+      "type": "Restaurant",
+      "cuisine": "BBQ, North Indian",
+      "image": "🍖"
+    },
+    {
+      "id": 28,
+      "name": "Tandoori Chicken",
+      "type": "Dish",
+      "cuisine": "North Indian",
+      "image": "🍗"
+    },
+    {
+      "id": 29,
+      "name": "Nandos",
+      "type": "Restaurant",
+      "cuisine": "Peri Peri, Chicken",
+      "image": "🍗"
+    },
+    {
+      "id": 30,
+      "name": "Peri Peri Chicken",
+      "type": "Dish",
+      "cuisine": "Peri Peri",
+      "image": "🍗"
+    }
+  ]
+}
