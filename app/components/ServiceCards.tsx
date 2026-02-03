@@ -2,69 +2,74 @@ import ArrowIcon from "./icons/ArrowIcon";
 
 interface ServiceCard {
   id: string;
-  badge: string;
-  badgeColor: string;
   title: string;
   subtitle: string;
-  imageBg: string;
+  discount: string;
   imageIcon: string;
+  imageBg: string;
 }
 
 const cards: ServiceCard[] = [
   {
     id: "food-delivery",
-    badge: "UP TO 60% OFF",
-    badgeColor: "bg-green-600",
-    title: "Food Delivery",
+    title: "FOOD DELIVERY",
     subtitle: "FROM RESTAURANTS",
+    discount: "UPTO 60% OFF",
+    imageIcon: "🍱",
     imageBg: "bg-orange-100",
-    imageIcon: "🍔",
   },
   {
-    id: "grocery",
-    badge: "UP TO 30% OFF",
-    badgeColor: "bg-purple-600",
-    title: "Quickmart",
+    id: "quickmart",
+    title: "QUICKMART",
     subtitle: "INSTANT GROCERY",
+    discount: "UPTO 60% OFF",
+    imageIcon: "🧺",
     imageBg: "bg-emerald-100",
-    imageIcon: "🛒",
+  },
+  {
+    id: "dineout",
+    title: "DINEOUT",
+    subtitle: "EAT OUT & SAVE MORE",
+    discount: "UPTO 50% OFF",
+    imageIcon: "🍽️",
+    imageBg: "bg-slate-100",
   },
 ];
 
 export default function ServiceCards() {
   return (
-    <section className="py-12 px-6 bg-green-500">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row gap-6">
+    <section className="py-8 px-6 bg-green-500">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-5">
         {cards.map((card) => (
           <div
             key={card.id}
-            className="bg-white rounded-3xl p-6 shadow-lg flex-1 relative overflow-hidden min-h-[280px] hover:shadow-xl transition-shadow cursor-pointer"
+            className="bg-white rounded-3xl p-6 shadow-lg relative overflow-hidden min-h-[260px] hover:shadow-xl transition-shadow cursor-pointer group"
           >
-            {/* Badge */}
-            <span
-              className={`${card.badgeColor} text-white text-xs font-bold px-3 py-1 rounded-full`}
-            >
-              {card.badge}
-            </span>
-
-            {/* Content */}
-            <h3 className="text-2xl font-bold text-gray-900 mt-4">
+            {/* Title */}
+            <h3 className="text-2xl font-extrabold text-gray-900 tracking-tight">
               {card.title}
             </h3>
-            <p className="text-gray-500 text-sm uppercase tracking-wide mt-1">
+
+            {/* Subtitle */}
+            <p className="text-gray-400 text-sm font-medium tracking-wide mt-1">
               {card.subtitle}
             </p>
 
+            {/* Discount Badge */}
+            <p className="text-green-500 text-sm font-bold mt-4">
+              {card.discount}
+            </p>
+
             {/* Arrow Button */}
-            <button className="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mt-6 hover:bg-green-600 transition-colors">
+            <button className="w-11 h-11 bg-green-500 rounded-full flex items-center justify-center mt-6 group-hover:bg-green-600 transition-colors shadow-md">
               <ArrowIcon className="w-5 h-5 text-white" />
             </button>
 
-            {/* Image Placeholder */}
+            {/* Image */}
             <div
-              className={`absolute right-4 bottom-4 w-32 h-32 ${card.imageBg} rounded-2xl flex items-center justify-center`}
+              className={`absolute right-0 bottom-0 w-36 h-36 ${card.imageBg} rounded-tl-3xl flex items-center justify-center`}
             >
-              <span className="text-5xl">{card.imageIcon}</span>
+              <span className="text-6xl">{card.imageIcon}</span>
             </div>
           </div>
         ))}

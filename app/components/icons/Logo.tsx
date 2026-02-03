@@ -7,14 +7,20 @@ export default function Logo({ className = "w-8 h-8" }: LogoProps) {
     <svg
       className={className}
       viewBox="0 0 32 32"
-      fill="currentColor"
+      fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
-      {/* Food bowl icon */}
-      <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 26C9.373 28 4 22.627 4 16h24c0 6.627-5.373 12-12 12z" />
-      <circle cx="9" cy="11" r="2" />
-      <circle cx="16" cy="9" r="2" />
-      <circle cx="23" cy="11" r="2" />
+      {/* Green rounded background */}
+      <rect width="32" height="32" rx="8" fill="#22C55E" />
+      {/* White food bowl */}
+      <path
+        d="M16 6C10.477 6 6 10.477 6 16s4.477 10 10 10 10-4.477 10-10S21.523 6 16 6zm0 18c-4.418 0-8-3.582-8-8h16c0 4.418-3.582 8-8 8z"
+        fill="white"
+      />
+      {/* Three dots representing food */}
+      <circle cx="11" cy="12" r="1.5" fill="white" />
+      <circle cx="16" cy="10" r="1.5" fill="white" />
+      <circle cx="21" cy="12" r="1.5" fill="white" />
     </svg>
   );
 }
