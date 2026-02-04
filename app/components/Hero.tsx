@@ -4,7 +4,7 @@ import LocationSelector from "./LocationSelector";
 
 export default function Hero() {
   return (
-    <section className="bg-green-500 py-16 pb-32 px-6 relative overflow-hidden">
+    <section className="bg-green-500 py-16 pb-32 px-6 relative">
       {/* Watermark Food Icons - Scattered in background */}
       <div className="absolute inset-0 opacity-10 pointer-events-none select-none overflow-hidden">
         {/* Left side watermarks */}

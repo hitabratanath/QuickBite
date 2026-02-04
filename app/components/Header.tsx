@@ -1,5 +1,6 @@
 import Logo from "./icons/Logo";
 import ArrowIcon from "./icons/ArrowIcon";
+import LoginDrawer from "./LoginDrawer";
 
 export default function Header() {
   return (
@@ -27,9 +28,11 @@ export default function Header() {
             Get the App
             <ArrowIcon className="w-4 h-4" />
           </button>
-          <button className="bg-gray-900 text-white px-5 py-2 rounded-lg hover:bg-gray-800 font-medium transition-colors">
-            Sign in
-          </button>
+          <LoginDrawer>
+            <button className="bg-gray-900 text-white px-5 py-2 rounded-lg hover:bg-gray-800 font-medium transition-colors">
+              Sign in
+            </button>
+          </LoginDrawer>
         </div>
       </div>
     </header>
