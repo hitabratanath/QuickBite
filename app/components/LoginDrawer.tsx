@@ -5,6 +5,8 @@ import {
   Drawer,
   DrawerClose,
   DrawerContent,
+  DrawerDescription,
+  DrawerTitle,
   DrawerTrigger,
 } from "@/components/ui/drawer";
 import { Input } from "@/components/ui/input";
@@ -29,7 +31,8 @@ export default function LoginDrawer({ children }: LoginDrawerProps) {
     return () => window.removeEventListener("resize", checkScreenSize);
   }, []);
 
-  const handleLogin = () => {
+  const handleLogin = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
     // Placeholder for login logic
     alert(`Login with phone: ${phoneNumber}`);
   };
@@ -38,6 +41,8 @@ export default function LoginDrawer({ children }: LoginDrawerProps) {
     <Drawer direction={isDesktop ? "right" : "bottom"}>
       <DrawerTrigger asChild>{children}</DrawerTrigger>
       <DrawerContent className={isDesktop ? "h-full w-[400px] sm:max-w-[400px]" : "!h-[80vh]"}>
+        <DrawerTitle className="sr-only">Login</DrawerTitle>
+        <DrawerDescription className="sr-only">Enter your phone number to login or create an account</DrawerDescription>
         <div className="flex flex-col h-full p-6">
           {/* Header */}
           <div className="flex items-start justify-between mb-6">
@@ -57,25 +62,27 @@ export default function LoginDrawer({ children }: LoginDrawerProps) {
           {/* Divider */}
           <div className="w-12 h-0.5 bg-gray-900 mb-8" />
 
-          {/* Phone Input */}
-          <div className="space-y-2 mb-6">
-            <label className="text-sm text-gray-500">Phone number</label>
-            <Input
-              type="tel"
-              placeholder="Enter your phone number"
-              value={phoneNumber}
-              onChange={(e) => setPhoneNumber(e.target.value)}
-              className="h-12 text-lg border-gray-200 focus:border-green-500 focus:ring-green-500"
-            />
-          </div>
+          {/* Login Form */}
+          <form onSubmit={handleLogin}>
+            <div className="space-y-2 mb-6">
+              <label className="text-sm text-gray-500">Phone number</label>
+              <Input
+                type="tel"
+                placeholder="Enter your phone number"
+                value={phoneNumber}
+                onChange={(e) => setPhoneNumber(e.target.value)}
+                className="h-12 text-lg border-gray-200 focus:border-green-500 focus:ring-green-500"
+                autoFocus
+              />
+            </div>
 
-          {/* Login Button */}
-          <Button
-            onClick={handleLogin}
-            className="w-full h-12 bg-green-500 hover:bg-green-600 text-white font-semibold text-base"
-          >
-            LOGIN
-          </Button>
+            <Button
+              type="submit"
+              className="w-full h-12 bg-green-500 hover:bg-green-600 text-white font-semibold text-base"
+            >
+              LOGIN
+            </Button>
+          </form>
 
           {/* Terms */}
           <p className="text-xs text-gray-500 mt-4">
